@@ -1,0 +1,6 @@
+gophish.db
+config.json
+*.key
+*.crt
+*.log
+.env

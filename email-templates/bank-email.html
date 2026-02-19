@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color:#f2f4f6; padding:20px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td align="center">
+			<table cellpadding="0" cellspacing="0" style="background:#ffffff; border-radius:8px; overflow:hidden;" width="600">
+				<tbody>
+					<tr>
+						<td style="background:#1a3d7c; color:white; padding:20px; text-align:center;">
+						<h2>SecureTrust Bank</h2>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:30px; color:#333333; font-size:15px; line-height:1.6;">
+						<p>Dear {{.FirstName}},</p>
+
+						<p>We recently detected unusual login activity on your online banking account. For your security, we require immediate verification of your account details.</p>
+
+						<p style="text-align:center; margin:30px 0;"><a href="{{.URL}}" style="background:#1a3d7c; color:#ffffff; padding:12px 24px; 
+   text-decoration:none; border-radius:4px; font-weight:bold;">Verify Account Now </a></p>
+
+						<p>If you do not complete verification within 24 hours, your online access may be temporarily restricted.</p>
+
+						<hr style="margin:25px 0;" />
+						<p style="font-size:13px; color:#888888;">⚠ This email is part of a cybersecurity awareness training exercise.<br />
+						Always verify sender addresses and avoid clicking suspicious links.</p>
+
+						<p style="font-size:14px;">Security Operations Team<br />
+						SecureTrust Bank</p>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>{{.Tracker}}</p>
+</body>
+</html>
